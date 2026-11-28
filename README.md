@@ -1,26 +1,5 @@
 # PhiUnlock
 
----
-
-***⚠ 💥该项目仅供研究学习 请勿用于商务和非法***
-
----
-
-***PhiUnlock ：新一代 phisap 继承
-者 采用直接修改而不是 模拟点击的方式比原项目更加方便 支持一键 patch config***
-
-***关键词 :Phisap, PhiUnlock ,PhiCrypto ,Sudo 板子一键打歌***
-
-
----
-
-
-***你想要源码？***
-
-***https://git.mcstark.edu.eu.org/mcstark***
-
----
-
 Unlock your Phigros PHi !!!!!!!!!!!!!!!!! (manbo?>)
 
 ---
